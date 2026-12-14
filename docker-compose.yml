@@ -1,0 +1,25 @@
+services:
+  backend:
+    build: ./backend
+    container_name: murtelecom-backend
+    restart: unless-stopped
+    env_file: ./backend/.env
+    environment:
+      DATABASE_URL: sqlite+aiosqlite:////app/data/murtelecom.db
+    volumes:
+      - murtelecom-data:/app/data
+      - murtelecom-logs:/app/logs
+      - ./backend/prompts:/app/prompts:ro  # образ Мурзи правится без пересборки
+
+  frontend:
+    build: ./frontend
+    container_name: murtelecom-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "127.0.0.1:7680:80"
+
+volumes:
+  murtelecom-data:
+  murtelecom-logs:

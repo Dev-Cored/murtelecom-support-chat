@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Муртелеком — интернет со скоростью кошачьего прыжка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Муртелеком, на главную">
+      <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <g transform="translate(1 8) scale(.4)">
+          <path d="M16 46 Q10 8 25 6 Q35 9 46 27 Z" fill="var(--ginger)"/>
+          <path d="M84 46 Q90 8 75 6 Q65 9 54 27 Z" fill="var(--ginger)"/>
+          <path d="M22 36 Q20 17 27 15 Q33 17 39 27 Z" fill="var(--nose)" opacity=".75"/>
+          <path d="M78 36 Q80 17 73 15 Q67 17 61 27 Z" fill="var(--nose)" opacity=".75"/>
+          <ellipse cx="50" cy="58" rx="40" ry="33" fill="var(--ginger)"/>
+          <path d="M44 29v6M50 27v8M56 29v6" stroke="var(--ginger-dark)" stroke-width="2.5" stroke-linecap="round"/>
+          <ellipse cx="35" cy="56" rx="6.5" ry="8" fill="var(--ink)"/>
+          <ellipse cx="65" cy="56" rx="6.5" ry="8" fill="var(--ink)"/>
+          <circle cx="37.5" cy="52.5" r="2.6" fill="#fff"/><circle cx="67.5" cy="52.5" r="2.6" fill="#fff"/>
+          <circle cx="33" cy="59.5" r="1.2" fill="#fff"/><circle cx="63" cy="59.5" r="1.2" fill="#fff"/>
+          <ellipse cx="24" cy="67" rx="7.5" ry="4.2" fill="var(--nose)" opacity=".55"/>
+          <ellipse cx="76" cy="67" rx="7.5" ry="4.2" fill="var(--nose)" opacity=".55"/>
+          <path d="M47 63 Q50 61 53 63 Q50 67 47 63Z" fill="var(--nose)"/>
+          <path d="M44 68 Q47 72 50 68 Q53 72 56 68" stroke="var(--ink)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          <path d="M13 61 4 59M13 66 4 68M87 61l9-2M87 66l9 2" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
+          <g stroke="var(--ink)" stroke-width="1.2" stroke-linejoin="round"><path d="M74 15 63 8v14z" fill="var(--nose)"/><path d="M74 15 85 8v14z" fill="var(--nose)"/><circle cx="74" cy="15" r="3.2" fill="#ff5d8f"/></g>
+        </g>
+        <path d="M38 9a7 7 0 0 1 5 5M38 3a13 13 0 0 1 9 9" stroke="var(--ink)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="logo__text">Муртелеком</span>
+    </a>
+    <nav class="main-nav" aria-label="Основное меню">
+      <a href="#tariffs">Интернет</a>
+      <a href="#tariffs">Телевидение</a>
+      <a href="#tariffs">Мобильная связь</a>
+      <a href="#support">Поддержка</a>
+    </nav>
+    <a class="btn btn--ghost" href="#support">Войти в чат</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__text">
+        <h1>Интернет со скоростью кошачьего прыжка</h1>
+        <p class="hero__lead">Подключаем квартиры и частные дома. Если что-то сломается, оператор Мурзя разберётся. Или скажет, что у нас всё работает.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#tariffs">Выбрать тариф</a>
+          <a class="btn btn--ghost" href="#support">Написать в поддержку</a>
+        </div>
+      </div>
+      <figure class="hero__art" aria-hidden="true" title="Не буди Мурзю. Ну, или попробуй">
+        <svg viewBox="0 0 320 300">
+          <path d="M262 214V150M282 214V166" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/>
+          <path d="M90 238C34 240 22 196 50 182" stroke="var(--ginger)" stroke-width="18" fill="none" stroke-linecap="round"/>
+          <g transform="translate(60 50) scale(2)">
+            <path d="M16 46 Q10 8 25 6 Q35 9 46 27 Z" fill="var(--ginger)"/>
+            <path d="M84 46 Q90 8 75 6 Q65 9 54 27 Z" fill="var(--ginger)"/>
+            <path d="M22 36 Q20 17 27 15 Q33 17 39 27 Z" fill="var(--nose)" opacity=".75"/>
+            <path d="M78 36 Q80 17 73 15 Q67 17 61 27 Z" fill="var(--nose)" opacity=".75"/>
+            <ellipse cx="50" cy="58" rx="40" ry="33" fill="var(--ginger)"/>
+            <path d="M44 29v6M50 27v8M56 29v6" stroke="var(--ginger-dark)" stroke-width="2.5" stroke-linecap="round"/>
+            <path class="eyes-sleep" d="M28 56 Q35 62 42 56M58 56 Q65 62 72 56" stroke="var(--ink)" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <g class="eyes-open">
+        <ellipse cx="35" cy="56" rx="6.5" ry="8" fill="var(--ink)"/>
+        <ellipse cx="65" cy="56" rx="6.5" ry="8" fill="var(--ink)"/>
+        <circle cx="37.5" cy="52.5" r="2.6" fill="#fff"/><circle cx="67.5" cy="52.5" r="2.6" fill="#fff"/>
+      </g>
+            <ellipse cx="24" cy="67" rx="7.5" ry="4.2" fill="var(--nose)" opacity=".55"/>
+            <ellipse cx="76" cy="67" rx="7.5" ry="4.2" fill="var(--nose)" opacity=".55"/>
+            <path d="M47 63 Q50 61 53 63 Q50 67 47 63Z" fill="var(--nose)"/>
+            <path d="M44 68 Q47 72 50 68 Q53 72 56 68" stroke="var(--ink)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <path d="M13 61 4 59M13 66 4 68M87 61l9-2M87 66l9 2" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
+            <g stroke="var(--ink)" stroke-width="1.2" stroke-linejoin="round"><path d="M74 15 63 8v14z" fill="var(--nose)"/><path d="M74 15 85 8v14z" fill="var(--nose)"/><circle cx="74" cy="15" r="3.2" fill="#ff5d8f"/></g>
+          </g>
+          <rect x="40" y="214" width="240" height="56" rx="18" fill="var(--ink)"/>
+          <rect class="led" x="76" y="236" width="14" height="10" rx="4" fill="var(--mint)"/>
+          <rect class="led led--2" x="100" y="236" width="14" height="10" rx="4" fill="var(--mint)"/>
+          <rect class="led led--3" x="124" y="236" width="14" height="10" rx="4" fill="var(--ginger)"/>
+          <ellipse cx="128" cy="217" rx="17" ry="11" fill="var(--ginger)"/>
+          <ellipse cx="192" cy="217" rx="17" ry="11" fill="var(--ginger)"/>
+          <path d="M122 213v6M128 212v7M134 213v6M186 213v6M192 212v7M198 213v6" stroke="var(--ginger-dark)" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="252" y="96" class="zzz">z</text>
+          <text x="270" y="70" class="zzz zzz--big">z</text>
+        </svg>
+        <figcaption>Мурзя. Дежурный инженер, 20 часов в сутки спит</figcaption>
+      </figure>
+    </section>
+
+    <section class="tariffs" id="tariffs" aria-labelledby="tariffs-title">
+      <h2 id="tariffs-title">Тарифы для дома</h2>
+      <div class="tariffs__grid">
+        <article class="tariff">
+          <h3>Котёнок</h3>
+          <p class="tariff__speed">100 <span>Мбит/с</span></p>
+          <ul>
+            <li>Хватит на видео с котиками</li>
+            <li>Роутер в аренду за 1 ₽</li>
+          </ul>
+          <p class="tariff__price">450 ₽ в месяц</p>
+          <a class="btn btn--ghost" href="#support">Подключить</a>
+        </article>
+        <article class="tariff tariff--featured">
+          <p class="tariff__badge">Выбор Мурзи</p>
+          <h3>Мурлыка</h3>
+          <p class="tariff__speed">500 <span>Мбит/с</span></p>
+          <ul>
+            <li>120 каналов ТВ, включая «Птички за окном»</li>
+            <li>Роутер Wi-Fi 6 бесплатно</li>
+          </ul>
+          <p class="tariff__price">690 ₽ в месяц</p>
+          <a class="btn btn--primary" href="#support">Подключить</a>
+        </article>
+        <article class="tariff">
+          <h3>Царь подушки</h3>
+          <p class="tariff__speed">1 <span>Гбит/с</span></p>
+          <ul>
+            <li>Интернет, ТВ и мобильная связь</li>
+            <li>Мастер приходит с лакомством</li>
+          </ul>
+          <p class="tariff__price">990 ₽ в месяц</p>
+          <a class="btn btn--ghost" href="#support">Подключить</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="support" id="support" aria-labelledby="support-title">
+      <div class="support__info">
+        <h2 id="support-title">Поддержка</h2>
+        <p>Мурзя отвечает круглосуточно, с перерывами на сон. Спросите его про тарифы, оплату, роутер или вызов мастера.</p>
+        <p class="support__note">Жалобы на скорость Мурзя принимает неохотно.</p>
+      </div>
+
+      <div class="chat" role="region" aria-label="Чат с поддержкой">
+        <div class="chat__head">
+          <div class="chat__avatar" aria-hidden="true">
+            <svg class="chat__face" viewBox="0 0 100 100" aria-hidden="true">
+              <path d="M16 46 Q10 8 25 6 Q35 9 46 27 Z" fill="var(--ginger)"/>
+              <path d="M84 46 Q90 8 75 6 Q65 9 54 27 Z" fill="var(--ginger)"/>
+              <path d="M22 36 Q20 17 27 15 Q33 17 39 27 Z" fill="var(--nose)" opacity=".75"/>
+              <path d="M78 36 Q80 17 73 15 Q67 17 61 27 Z" fill="var(--nose)" opacity=".75"/>
+              <ellipse cx="50" cy="58" rx="40" ry="33" fill="var(--ginger)"/>
+              <path d="M44 29v6M50 27v8M56 29v6" stroke="var(--ginger-dark)" stroke-width="2.5" stroke-linecap="round"/>
+              <ellipse cx="35" cy="56" rx="6.5" ry="8" fill="var(--ink)"/>
+              <ellipse cx="65" cy="56" rx="6.5" ry="8" fill="var(--ink)"/>
+              <circle cx="37.5" cy="52.5" r="2.6" fill="#fff"/><circle cx="67.5" cy="52.5" r="2.6" fill="#fff"/>
+              <circle cx="33" cy="59.5" r="1.2" fill="#fff"/><circle cx="63" cy="59.5" r="1.2" fill="#fff"/>
+              <ellipse cx="24" cy="67" rx="7.5" ry="4.2" fill="var(--nose)" opacity=".55"/>
+              <ellipse cx="76" cy="67" rx="7.5" ry="4.2" fill="var(--nose)" opacity=".55"/>
+              <path d="M47 63 Q50 61 53 63 Q50 67 47 63Z" fill="var(--nose)"/>
+              <path d="M44 68 Q47 72 50 68 Q53 72 56 68" stroke="var(--ink)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+              <path d="M13 61 4 59M13 66 4 68M87 61l9-2M87 66l9 2" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
+              <g stroke="var(--ink)" stroke-width="1.2" stroke-linejoin="round"><path d="M74 15 63 8v14z" fill="var(--nose)"/><path d="M74 15 85 8v14z" fill="var(--nose)"/><circle cx="74" cy="15" r="3.2" fill="#ff5d8f"/></g>
+            </svg>
+          </div>
+          <div class="chat__who">
+            <p class="chat__name">Мурзя</p>
+            <p class="chat__status" id="chat-status">онлайн, немножко сонный</p>
+          </div>
+          <div class="chat__tools" id="chat-tools" hidden>
+            <button class="btn btn--small btn--quiet" type="button" id="sound-btn" aria-pressed="true">Звук: вкл</button>
+            <button class="btn btn--small" type="button" id="clear-btn">Очистить чат</button>
+            <button class="btn btn--small btn--quiet" type="button" id="logout-btn">Выйти</button>
+          </div>
+        </div>
+
+        <form class="auth" id="auth-form" novalidate>
+          <h3 class="auth__title" id="auth-title">Вход в чат</h3>
+          <p class="auth__hint" id="auth-hint">Мурзя отвечает только своим. Войди, и можно болтать~</p>
+
+          <label class="field" for="username">
+            <span class="field__label">Логин</span>
+            <input class="field__input" id="username" name="username" type="text" autocomplete="username"
+                   placeholder="например, cat_lover" aria-describedby="username-error">
+            <span class="field__error" id="username-error"></span>
+          </label>
+
+          <label class="field" for="password">
+            <span class="field__label">Пароль</span>
+            <input class="field__input" id="password" name="password" type="password" autocomplete="current-password"
+                   placeholder="не меньше 6 символов" aria-describedby="password-error">
+            <span class="field__error" id="password-error"></span>
+          </label>
+
+          <p class="auth__error" id="auth-error" role="alert"></p>
+          <button class="btn btn--primary auth__submit" type="submit" id="auth-submit">Войти</button>
+          <p class="auth__switch">
+            <span id="auth-switch-text">Ещё нет аккаунта?</span>
+            <button class="link-btn" type="button" id="auth-switch">Зарегистрироваться</button>
+          </p>
+        </form>
+
+        <div class="chat__body" id="chat-body" hidden>
+          <div class="chat__messages" id="messages" aria-live="polite"></div>
+
+          <form class="chat__form" id="chat-form" novalidate>
+            <label class="visually-hidden" for="message-input">Сообщение</label>
+            <textarea id="message-input" class="chat__input" rows="1" placeholder="Напиши Мурзе…"
+                      aria-describedby="message-error message-count"></textarea>
+            <button class="btn btn--primary btn--send" type="submit" id="send-btn">Отправить</button>
+            <p class="chat__error" id="message-error" role="alert"></p>
+            <p class="chat__count" id="message-count">0 / 1000</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img class="site-footer__murzya" id="footer-murzya" src="img/murzya-footer.webp" width="337" height="480"
+         alt="Мурзя в полосатых гольфиках смущённо прячет мордочку за хвостиком" loading="lazy">
+    <details class="registry">
+      <summary>Реестр Мурнадзора</summary>
+      <p>По решению Мурнадзора в сети Муртелеком заблокированы:</p>
+      <ul>
+        <li>пылесос.рф — громко и страшно</li>
+        <li>ветеринар.ру — там делают уколы</li>
+        <li>купание-котиков.com — мокро, фу</li>
+        <li>диета-для-котов.net — без комментариев</li>
+        <li>собаки.онлайн — сами понимаете</li>
+      </ul>
+      <p>Обходить блокировки запрещено. Особенно через МурПН под одеялом.</p>
+    </details>
+    <p>Муртелеком — вымышленный провайдер, учебный проект. Совпадения с настоящими провайдерами случайны, а котики настоящие.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
